@@ -58,3 +58,16 @@ export const MovingPictureApp: React.FC<IMovingPictureAppProps> = ({}) => {
   );
 }
 ```
+or
+```js
+import React from "react";
+import "./App.css";
+import { MovingPicture } from "particalizor-3000";
+import testImage from "./testImage.png";
+
+function App() {
+  return <MovingPicture imageSource={testImage} />;
+}
+
+export default App; 
+```
