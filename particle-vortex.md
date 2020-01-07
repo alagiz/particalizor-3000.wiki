@@ -1,3 +1,6 @@
+## description
+creates randomized particalized image with vortexes
+
 |  particalized-3000             | 
 |:------------------------------:|
 |![particalizedImage](https://raw.githubusercontent.com/ArtemAlagizov/images-for-repos/master/particalizor-another-vortex.gif)|
@@ -52,4 +55,17 @@ export const ParticleVortexApp: React.FC<IParticleVortexAppProps> = ({}) => {
     />
   );
 }
+```
+or 
+```js
+import React from "react";
+import "./App.css";
+import { ParticleVortex } from "particalizor-3000";
+import testImage from "./testImage.png";
+
+function App() {
+  return <ParticleVortex imageWidth={840} imageHeight={384}/>;
+}
+
+export default App; 
 ```
