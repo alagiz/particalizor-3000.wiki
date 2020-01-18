@@ -4,8 +4,9 @@ creates randomized particalized image with vortexes
 |  particalized-3000             | 
 |:------------------------------:|
 |![particalizedImage](https://raw.githubusercontent.com/ArtemAlagizov/images-for-repos/master/particalizor-another-vortex.gif)|
+|![particalizedImage](https://raw.githubusercontent.com/ArtemAlagizov/images-for-repos/master/particalizor-art-vortex.gif)|
 
-**settings used to create the example image above**
+**settings used to create first example image above**
 ```tsx
 import React from "react";
 import { ParticleVortex } from "particalizor-3000";
@@ -19,6 +20,24 @@ export const ParticleVortexApp: React.FC<IParticleVortexAppProps> = ({}) => {
       particleTraceWidth={2}
       particleNumber={2400}
       particleLifeTime={100}
+    />
+  );
+}
+```
+**settings used to create second example image above**
+```tsx
+import React from "react";
+import { ParticleVortex } from "particalizor-3000";
+
+export const ParticleVortexApp: React.FC<IParticleVortexAppProps> = ({}) => {
+  return (
+    <ParticleVortex
+      imageWidth={840}
+      imageHeight={384}
+      vortexNumber={3}
+      particleTraceWidth={600}
+      particleNumber={30}
+      particleLifeTime={1100}
     />
   );
 }
